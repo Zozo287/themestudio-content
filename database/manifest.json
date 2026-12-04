@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "databaseVersion": 1,
+  "updatedAt": "2026-12-04T21:00:00Z",
+  "minAppVersion": 1,
+  "files": [
+    { "name": "catalog", "path": "database/catalog.json", "version": 1, "size": 236, "sha256": "9f66aaf9127e2ffb5712629461e544babd5dedceadb8f7d922981ad780cf7810" }
+  ]
+}
